@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1086380036295",
+    "project_id": "jaani-ai-studio",
+    "storage_bucket": "jaani-ai-studio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086380036295:android:d4dd8484797ee28d582ee2",
+        "android_client_info": {
+          "package_name": "com.jaani.aistudio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsI03uikImeGlaF915LVzcsvcM4YY-kgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
