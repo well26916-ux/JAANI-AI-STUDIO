@@ -1,0 +1,25 @@
+name: Build ECC Agents and Skills Toolkit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package-ecc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download official ECC
+        run: git clone --depth 1 https://github.com/affaan-m/ECC.git ecc-source
+
+      - name: Create toolkit ZIP
+        run: zip -qr JAANI_ECC_AGENTS_SKILLS_TOOLKIT.zip ecc-source
+
+      - name: Upload toolkit
+        uses: actions/upload-artifact@v4
+        with:
+          name: JAANI-ECC-Agents-Skills-Toolkit
+          path: JAANI_ECC_AGENTS_SKILLS_TOOLKIT.zip
